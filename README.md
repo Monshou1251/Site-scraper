@@ -4,13 +4,20 @@ Docker-образ для скачивания сайтов с модификац
 
 ## Сборка и запуск
 
-### 1. Собрать образ
+### 1. Клонировать репозиторий
+
+```bash
+git clone https://github.com/monshou1251/Site-scraper.git
+cd site-scraper
+```
+
+### 2. Собрать образ
 
 ```bash
 docker build -t site-scraper .
 ```
 
-### 2. Запустить контейнер
+### 3. Запустить контейнер
 
 ```bash
 docker run -it -p 8008:8008 site-scraper
